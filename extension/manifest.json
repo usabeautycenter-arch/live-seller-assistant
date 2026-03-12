@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "SellerOS",
+  "version": "1.0.0",
+  "description": "Live selling control panel for Whatnot sellers.",
+  "permissions": ["storage", "activeTab", "sidePanel"],
+  "host_permissions": ["http://localhost:4000/*", "http://127.0.0.1:4000/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "SellerOS",
+    "default_popup": "popup.html"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
